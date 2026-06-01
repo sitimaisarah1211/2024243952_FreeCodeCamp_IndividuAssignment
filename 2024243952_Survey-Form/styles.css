@@ -1,0 +1,127 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #71b7e6, #9b59b6);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Gaya Tulisan Tajuk Utama */
+#title {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 5px;
+  font-size: 2.5rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Gaya Teks Penerangan */
+#description {
+  color: #f3f3f3;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* Gaya Kotak Borang (Form Container) */
+#survey-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 600px;
+  box-sizing: border-box;
+}
+
+/* Jarak bagi setiap kumpulan input */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Gaya Label Teks */
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+/* Gaya untuk Input Teks, Nombor, Email, dan Dropdown Sebaris */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Kesan apabila pengguna klik pada kotak input (Focus State) */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #9b59b6;
+  outline: none;
+  box-shadow: 0 0 8px rgba(155, 89, 182, 0.2);
+}
+
+/* Gaya bagi bahagian Radio dan Checkbox */
+.radio-label,
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  font-weight: normal;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.radio-label input,
+.checkbox-label input {
+  margin-right: 10px;
+  width: auto;
+}
+
+.group-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+/* Gaya Kotak Komen (Textarea) */
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Gaya Butang Hantar (Submit Button) */
+#submit {
+  background-color: #9b59b6;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+#submit:hover {
+  background-color: #8e44ad;
+}

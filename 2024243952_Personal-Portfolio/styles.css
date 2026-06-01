@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth; /* Kesan skrol yang lancar apabila menu diklik */
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #333;
+  padding: 15px;
+  text-align: center;
+  z-index: 1000; /* Memastikan navbar sentiasa di lapisan atas */
+}
+
+#navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+#navbar a:hover {
+  color: #007bff;
+}
+
+#welcome-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  padding-top: 60px; /* Jarak keselamatan dari navbar */
+}
+
+#welcome-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+#project-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+#project-section h2 {
+  margin-bottom: 20px;
+}
+
+.project-tile {
+  background-color: #ddd;
+  margin: 20px auto;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.project-tile a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background-color: #333;
+}
+
+#profile-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#profile-link:hover {
+  text-decoration: underline;
+}
+
+/* Media Query untuk Skrin Kecil */
+@media (max-width: 600px) {
+  #navbar {
+    font-size: 14px;
+  }
+
+  #welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  .project-tile {
+    width: 90%;
+  }
+}
